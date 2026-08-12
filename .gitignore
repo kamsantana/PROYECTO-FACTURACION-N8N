@@ -1,0 +1,24 @@
+# Variables de entorno y secretos (de cualquier subcarpeta)
+.env
+.env.*
+*.env
+
+# Modulos de Node.js (raíz y subcarpetas)
+node_modules/
+**/node_modules/
+
+# Logs de error
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Configuración de VSCode / Sistema
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Archivos de comprobantes o PDF/XML generados en el storage
+storage/
+**/storage/
+*.pdf
+*.xml

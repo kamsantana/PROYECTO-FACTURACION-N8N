@@ -1,0 +1,11 @@
+{
+    "name": "n8n-workflow",
+    "version": "1.0.0",
+    "scripts": {
+        "bot": "node start.js"
+    },
+    "dependencies": {
+        "cloudflared": "^0.7.1",
+        "localtunnel": "^2.0.2"
+    }
+}
