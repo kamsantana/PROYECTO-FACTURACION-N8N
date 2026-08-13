@@ -1,4 +1,4 @@
-# 🧾 SISTEMA AUTOMATIZADO PARA LA SIMULACIÓN DE FACTURACIÓN ELECTRÓNICA MEDIANTE LA PLATAFORMA N8N
+# SISTEMA AUTOMATIZADO PARA LA SIMULACIÓN DE FACTURACIÓN ELECTRÓNICA MEDIANTE LA PLATAFORMA N8N
 
 Sistema web y empresarial para la **simulación de facturación electrónica**, desarrollado con **Next.js, Node.js, Express, n8n e Inteligencia Artificial**. El proyecto está adaptado a la estructura y procesos de comprobantes electrónicos utilizados por el **Servicio de Rentas Internas (SRI) del Ecuador** y permite automatizar la emisión, autorización simulada, generación de comprobantes, almacenamiento, notificaciones y consulta mediante Telegram.
 
@@ -6,7 +6,7 @@ Sistema web y empresarial para la **simulación de facturación electrónica**, 
 
 ---
 
-## 📋 Descripción del proyecto
+## Descripción del proyecto
 
 El sistema está compuesto por tres componentes principales:
 
@@ -18,7 +18,7 @@ El sistema permite automatizar el procesamiento de una factura electrónica desd
 
 ---
 
-# 🏗️ Arquitectura del sistema
+# Arquitectura del sistema
 
 ```text
                     ┌─────────────────────────┐
@@ -172,7 +172,7 @@ Esto permite mantener el contexto de las conversaciones realizadas mediante Tele
 
 ---
 
-# 🔄 Flujos de n8n
+# Flujos de n8n
 
 El proyecto utiliza dos workflows principales:
 
@@ -312,7 +312,7 @@ http://localhost:4000
 
 ---
 
-# 🌐 3. Ejecutar el cliente web
+# 3. Ejecutar el cliente web
 
 Ingresar a:
 
@@ -340,7 +340,7 @@ http://localhost:3000
 
 ---
 
-# ⚙️ 4. Ejecutar n8n
+# 4. Ejecutar n8n
 
 Desde la carpeta:
 
@@ -370,7 +370,7 @@ Posteriormente acceder a la interfaz web de n8n.
 
 ---
 
-# 📥 Importación de workflows
+# Importación de workflows
 
 En n8n:
 
@@ -423,7 +423,7 @@ Se recomienda utilizar las credenciales administradas directamente por n8n o var
 
 ---
 
-# 🧪 Casos de uso
+# Casos de uso
 
 ## Emisión de factura
 
@@ -537,7 +537,7 @@ proyecto-facturacion/
 
 ---
 
-# 🧰 Versiones utilizadas
+# Versiones utilizadas
 
 Las versiones verificadas durante el desarrollo son:
 
