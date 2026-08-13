@@ -1,4 +1,4 @@
-# 🧾 Sistema Automatizado para la Simulación de Facturación Electrónica mediante n8n
+# 🧾 SISTEMA AUTOMATIZADO PARA LA SIMULACIÓN DE FACTURACIÓN ELECTRÓNICA MEDIANTE LA PLATAFORMA N8N
 
 Sistema web y empresarial para la **simulación de facturación electrónica**, desarrollado con **Next.js, Node.js, Express, n8n e Inteligencia Artificial**. El proyecto está adaptado a la estructura y procesos de comprobantes electrónicos utilizados por el **Servicio de Rentas Internas (SRI) del Ecuador** y permite automatizar la emisión, autorización simulada, generación de comprobantes, almacenamiento, notificaciones y consulta mediante Telegram.
 
