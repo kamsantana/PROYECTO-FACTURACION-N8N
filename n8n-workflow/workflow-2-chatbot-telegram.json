@@ -111,7 +111,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.telegram.org/bot8943655662:AAEfl1dxsEOd3e2Qs0Y4hYZrMsY7XbUr-MQ/sendMessage",
+        "url": "https://api.telegram.org/botCOLOCAR_TOKEN_AQUI/sendMessage",
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={\n  \"chat_id\": {{ $('Telegram Trigger').item.json.message.chat.id }},\n  \"text\": {{ JSON.stringify($json.output) }}\n}",
